@@ -1,0 +1,7 @@
+workstation,gpu_model,driver_version,latest_driver_version
+WS-101,NVIDIA GeForce RTX 3060,546.17,546.17
+WS-102,NVIDIA GeForce GTX 1660,536.99,546.17
+WS-103,AMD Radeon RX 6600,23.11.1,23.11.1
+WS-104,Intel UHD Graphics 620,31.0.101.2121,31.0.101.2151
+WS-105,NVIDIA GeForce RTX 4070,546.33,546.17
+WS-106,AMD Radeon RX 580,23.5.2,
